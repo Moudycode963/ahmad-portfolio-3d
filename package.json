@@ -1,0 +1,29 @@
+{
+  "name": "ahmad-portfolio-3d",
+  "version": "1.0.0",
+  "description": "Professional 3D Portfolio for Ahmad Abo Shameh",
+  "private": true,
+  "dependencies": {
+    "@react-three/drei": "^9.88.3",
+    "@react-three/fiber": "^8.13.0",
+    "@react-three/postprocessing": "^2.15.0",
+    "framer-motion": "^10.18.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.5.0",
+    "three": "^0.154.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "vite": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build"
+  }
+}
